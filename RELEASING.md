@@ -52,4 +52,5 @@ The publish workflow will automatically:
 1. Extract the version number from the updated podspec
 2. Create a git tag with the version number (e.g., `1.7.0`)
 3. Push the tag to GitHub
-4. Publish the pod to CocoaPods trunk using `pod trunk push --allow-warnings`
+
+New releases are not published to CocoaPods trunk, which is read-only. Install them with Swift Package Manager.

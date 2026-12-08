@@ -18,7 +18,7 @@ Please be aware that this SDK is built as an extension of and requires the use o
 
 ## Get the SDK
 
-The mParticle-Apple-Media-SDK is available via [Swift Package Manager](https://github.com/swiftlang/swift-package-manager) or [CocoaPods](https://cocoapods.org/?q=mparticle). Follow the instructions below based on your preference.
+New releases of the mParticle Apple Media SDK are available through [Swift Package Manager](https://github.com/swiftlang/swift-package-manager) only. [CocoaPods](https://cocoapods.org/?q=mparticle) remains available for versions already published to CocoaPods Trunk.
 
 #### Swift Package Manager
 
@@ -29,6 +29,8 @@ Enter the repository URL `https://github.com/mParticle/mparticle-apple-media-sdk
 Select the `mParticle-Apple-Media-SDK` package product and click "Add Package".
 
 #### CocoaPods
+
+Use these instructions only for previously published versions.
 
 To integrate the Media SDK using CocoaPods, specify it in your Podfile:
 
